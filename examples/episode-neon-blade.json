@@ -1,0 +1,102 @@
+{
+  "title": "NEON BLADE \u2014 Episode 1",
+  "topic": "Cyberpunk ronin breaking a city-wide signal blackout in neon rain",
+  "genre": "anime",
+  "aspect": "9:16",
+  "width": 450,
+  "height": 800,
+  "fps": 20,
+  "caption_style": "hormozi",
+  "music_bed": "cyberpunk-pulse",
+  "voices": {
+    "Kairo": {
+      "macos_say": "Daniel",
+      "rate": 182,
+      "gemini_tts": "Fenrir",
+      "style_prompt": "Speak like a calm, intense cyberpunk anime protagonist",
+      "elevenlabs_voice_id": "pNInz6obpgDQGcFmaJgB"
+    },
+    "Narrator": {
+      "macos_say": "Samantha",
+      "rate": 175,
+      "gemini_tts": "Kore",
+      "style_prompt": "Speak like a dramatic movie trailer narrator",
+      "elevenlabs_voice_id": "21m00Tcm4TlvDq8ikWAM"
+    }
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "image": "frames/shot_01.jpg",
+      "duration": 1.661,
+      "camera": "pan-up",
+      "zoom_from": 1.12,
+      "zoom_to": 1.24,
+      "fx": [
+        "rain",
+        "vignette"
+      ],
+      "transition": "whip-left",
+      "speaker": "Kairo",
+      "narration": "The rain hides their signal."
+    },
+    {
+      "id": "shot_02",
+      "image": "frames/shot_02.jpg",
+      "duration": 1.201,
+      "camera": "crash-zoom",
+      "zoom_from": 1.05,
+      "zoom_to": 1.28,
+      "tilt_from": -2.5,
+      "tilt_to": 2.0,
+      "fx": [
+        "speedlines",
+        "chromatic",
+        "vignette"
+      ],
+      "transition": "flash",
+      "speaker": "Kairo",
+      "narration": "Not for long."
+    },
+    {
+      "id": "shot_03",
+      "image": "frames/shot_03.jpg",
+      "duration": 1.758,
+      "camera": "crash-zoom",
+      "zoom_from": 1.04,
+      "zoom_to": 1.32,
+      "tilt_from": 2.5,
+      "tilt_to": -2.5,
+      "fx": [
+        "flash",
+        "speedlines",
+        "shake",
+        "chromatic"
+      ],
+      "shake": 10.0,
+      "transition": "flash",
+      "speaker": "Kairo",
+      "narration": "One strike breaks the grid."
+    },
+    {
+      "id": "shot_04",
+      "image": "frames/shot_04.jpg",
+      "duration": 2.261,
+      "camera": "dolly-out",
+      "zoom_from": 1.26,
+      "zoom_to": 1.06,
+      "fx": [
+        "flash",
+        "embers",
+        "rain",
+        "vignette"
+      ],
+      "transition": "cut",
+      "speaker": "Narrator",
+      "narration": "Neon Blade. Episode One."
+    }
+  ],
+  "dialogue_wav": "audio/dialogue_master.wav",
+  "captions_json": "audio/captions.json",
+  "retimed_duration": 6.881
+}
